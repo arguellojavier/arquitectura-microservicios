@@ -1,4 +1,4 @@
-# 🐧 Penguin Challenge - Microservicios
+# Microservicios
 
 ## Arquitectura
 
